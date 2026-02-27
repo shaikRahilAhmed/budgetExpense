@@ -1,0 +1,7 @@
+project_id = "pyaoobiojgfhmvshmttf"
+
+[functions.generate-nudge]
+verify_jwt = false
+
+[functions.analyze-spending]
+verify_jwt = false
